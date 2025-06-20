@@ -21,8 +21,8 @@ The `dataset` folder contains both the raw retrieved data and the final refined 
 Additional scripts are included for reproducing key results from the article, such as performing Gibbs-Helmholtz regression, plotting data, and conducting t-tests.
 
 "The detailed scientific rationale for this project is available as a preprint on ChemRxiv:  
-*Enhancing ILThermo Reliability for Machine Learning: Statistical Resolution of Conflicted Activity Data*  
-(https://chemrxiv.org/engage/chemrxiv/article-details/67efbbba81d2151a02fbedcc)"
+*Statistical Curation of Thermophysical Data: Resolving Conflicted Activity Coefficients in ILThermo for Machine Learning*  
+(https://chemrxiv.org/engage/chemrxiv/article-details/68483300c1cb1ecda0d4448d)"
 
 
 
